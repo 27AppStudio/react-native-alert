@@ -1,5 +1,7 @@
 # Changelog
 
+## [0.1.4](https://github.com/27AppStudio/react-native-alert/compare/v0.1.3...v0.1.4) (2026-12-08)
+
 ## [0.1.3](https://github.com/27AppStudio/react-native-alert/compare/v0.1.2...v0.1.3) (2026-11-19)
 
 ### Bug Fixes
